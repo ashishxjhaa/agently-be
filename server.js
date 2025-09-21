@@ -19,7 +19,11 @@ import validateRow from "./validate.js";
 dotenv.config();
 
 
-app.use(cors());
+app.use(cors({
+    origin: "https://agently-sable.vercel.app",
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    credentials: true
+}));
 app.use(express.json());
 
 
